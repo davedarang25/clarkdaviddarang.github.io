@@ -82,6 +82,15 @@ const PortfolioData = {
       pdfLink: "assets/images/badges/PythonEssentials1Update20261004-20-cj7iu.pdf",
       links: "https://www.credly.com/badges/6145defa-9d72-460f-9144-0d311644304a/public_url",
     },
+    {
+      title: "Certiport Database",
+      issuer: "Certiport Information Technology Specialist",
+      issueDate: "1-Dec-2026",
+      badgeIcon: "shield-check",
+      badgeImage: "assets/images/badges/IT_Specialist_Database.png",
+      pdfLink: "assets/images/badges/Certiport_Database_Darang.pdf",
+      links: "https://www.credly.com/badges/93e9ad54-8f5c-497b-bc5f-3fa9f6b3066e/public_url",
+    },
   ],
 
   experiences: [
